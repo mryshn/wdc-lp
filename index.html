@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>WORK REVOLUTION | WDC</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;600;700;900&display=swap" rel="stylesheet">
+
+  <!-- OGP / Favicon（画像用意できたらパス差し替え） -->
+  <meta property="og:title" content="WORK REVOLUTION | WDC">
+  <meta property="og:description" content="Web Design Conference vol.24 - 2030.05.30">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="images/ogp.jpg">
+  <link rel="icon" href="images/favicon.png" type="image/png">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- ===== Header ===== -->
+  <header class="header">
+    <div class="container header__inner">
+      <a href="images/ogp.jpg" class="logo">WDC</a>
+      <nav class="nav">
+        <a href="#about">ABOUT</a>
+        <a href="#speaker">SPEAKER</a>
+        <a href="#session">SESSION</a>
+        <a href="#register" class="nav__cta">お申し込み</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" aria-label="メインビジュアル">
+    <div class="container hero__grid">
+      <div class="hero__copy">
+        <p class="eyebrow">Web Design Conference vol.24</p>
+        <h1 class="hero__title">WORK<br>REVOLUTION</h1>
+        <p class="hero__date">2030.05.30</p>
+        <a href="#register" class="btn btn--pill">お申し込み</a>
+      </div>
+      <div class="hero__image">
+        <img src="images/hero-speaker.png" alt="メインスピーカー" />
+      </div>
+    </div>
+    <div class="hero__glow"></div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section id="about" class="section section--dark" aria-labelledby="about-title">
+    <div class="container">
+      <h2 class="section__title" id="about-title">ABOUT <span>イベントについて</span></h2>
+      <div class="about__grid">
+        <figure class="about__media">
+          <img src="images/about-photo.jpg" alt="ワークスペースの写真">
+        </figure>
+        <div class="about__text">
+          <h3 class="about__theme">テーマ：<strong>定時で帰る</strong></h3>
+          <p>
+            対談形式にてお届けします。世界最速で定時に帰る男、ショーン・デイビット・ジュニア氏が仕事と人生のバランスを語ります。
+          </p>
+          <ul class="about__facts">
+            <li><b>日時</b>：2030/05/30（木） 13:00–18:00</li>
+            <li><b>会場</b>：東京デザインシティ</li>
+            <li><b>対象</b>：学生・社会人</li>
+            <li><b>参加費</b>：無料</li>
+          </ul>
+          <a href="#register" class="btn btn--pill">お申し込み</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SPEAKER ===== -->
+  <section id="speaker" class="section section--gradient" aria-labelledby="speaker-title">
+    <div class="container">
+      <h2 class="section__title" id="speaker-title">SPEAKER <span>スピーカー</span></h2>
+
+      <article class="speaker">
+        <div class="speaker__text">
+          <h3 class="speaker__name">Shawn David Jr</h3>
+          <p class="speaker__name-ja">ショーン・デイビット・ジュニア</p>
+          <p class="speaker__bio">
+            新進気鋭のアートディレクター。デザインと生産性の両立を掲げ、数々の講演で高い評価を得る。著書に『It’s 5PM Somewhere』。
+          </p>
+        </div>
+        <div class="speaker__photo">
+          <img src="images/shawn.png" alt="Shawn David Jr の写真">
+        </div>
+      </article>
+
+      <article class="speaker speaker--reverse">
+        <div class="speaker__text">
+          <h3 class="speaker__name">Mihoko Tennis</h3>
+          <p class="speaker__name-ja">ミホコ・テニース</p>
+          <p class="speaker__bio">
+            会社員×プロテニスプレイヤー。効率化の視点から“時間設計”のメソッドを提唱。
+          </p>
+        </div>
+        <div class="speaker__photo">
+          <img src="images/mihoko.png" alt="Mihoko Tennis の写真">
+        </div>
+      </article>
+
+      <article class="speaker">
+        <div class="speaker__text">
+          <h3 class="speaker__name">Jecica Pannacotta</h3>
+          <p class="speaker__name-ja">ジェシカ・パンナコッタ</p>
+          <p class="speaker__bio">
+            プロダクトマネージャー。“短く働くための長い準備”をテーマに、習慣化とチーム設計を研究。
+          </p>
+        </div>
+        <div class="speaker__photo">
+          <img src="images/jecica.png" alt="Jecica Pannacotta の写真">
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ===== SESSION ===== -->
+  <section id="session" class="section section--dark" aria-labelledby="session-title">
+    <div class="container">
+      <h2 class="section__title" id="session-title">SESSION <span>セッション</span></h2>
+      <ul class="session">
+        <li class="session__row">
+          <time class="session__time">13:00–14:00</time>
+          <div class="session__desc">
+            ライトニングトーク：定時に帰る、それはアンドロイドになること
+            <span class="session__meta">ショーン・デイビット・ジュニア ほか</span>
+          </div>
+        </li>
+        <li class="session__row">
+          <time class="session__time">14:00–18:00</time>
+          <div class="session__desc">
+            仕事にとって“戻る”の最適解を考える方法
+            <span class="session__meta">パネルディスカッション</span>
+          </div>
+        </li>
+        <li class="session__row">
+          <time class="session__time">18:00–24:00</time>
+          <div class="session__desc">
+            2部懇親会（任意）
+            <span class="session__meta">会場内ラウンジ</span>
+          </div>
+        </li>
+        <li class="session__row">
+          <time class="session__time">24:00–25:00</time>
+          <div class="session__desc">
+            深ナイト相談室
+            <span class="session__meta">モデレーター：ジェシカ</span>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ===== REGISTER ===== -->
+  <section id="register" class="section section--pattern" aria-labelledby="register-title">
+    <div class="container">
+      <h2 class="section__title" id="register-title">REGISTER <span>お申し込み</span></h2>
+
+      <form class="form" action="#" method="post" onsubmit="alert('デモです。送信処理は未接続です。'); return false;">
+        <div class="form__row">
+          <label for="role">ご職業 <span aria-hidden="true" class="req">*</span></label>
+          <select id="role" name="role" required>
+            <option value="">選択してください</option>
+            <option>会社員</option>
+            <option>個人事業主</option>
+            <option>学生</option>
+            <option>その他</option>
+          </select>
+        </div>
+
+        <div class="form__row">
+          <label for="name">お名前 <span aria-hidden="true" class="req">*</span></label>
+          <input id="name" name="name" type="text" required placeholder="山田 太郎" />
+        </div>
+
+        <div class="form__row">
+          <label for="email">メールアドレス <span aria-hidden="true" class="req">*</span></label>
+          <input id="email" name="email" type="email" required placeholder="example@mail.com" />
+        </div>
+
+        <div class="form__row">
+          <label for="question">スピーカーに質問したいこと</label>
+          <textarea id="question" name="question" rows="5" placeholder="ご質問があればご記入ください"></textarea>
+        </div>
+
+        <div class="form__row">
+          <label for="how">WDCをどこで知りましたか？</label>
+          <input id="how" name="how" type="text" placeholder="例）SNS広告、友人の紹介 など" />
+        </div>
+
+        <div class="form__actions">
+          <button type="submit" class="btn btn--pill btn--full">送信する</button>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <small>©2030 Web Design Conference</small>
+    </div>
+  </footer>
+
+  <!-- スムーススクロール（CSSだけでも可だが念のため） -->
+  <script>
+    document.documentElement.style.scrollBehavior = 'smooth';
+  </script>
+</body>
+</html>
