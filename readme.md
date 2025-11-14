@@ -17,15 +17,15 @@ Figmaデザインをもとに、HTML/CSSのみで忠実に再現**していま�
 ## 🧱 構成
 
 wdc-lp/
-├─ index.html # メインHTML
-├─ style.css # スタイル定義
-└─ images/ # 画像素材（Figmaから書き出し）
-├─ hero-speaker.png
-├─ about-photo.jpg
-├─ spk-1.jpg
-├─ spk-2.jpg
-├─ spk-3.jpg
-├─ ogp.jpg
+├─ index.html # メインHTML<br>
+├─ style.css # スタイル定義<br>
+└─ images/ # 画像素材（Figmaから書き出し）<br>
+├─ hero-speaker.png<br>
+├─ about-photo.jpg<br>
+├─ spk-1.jpg<br>
+├─ spk-2.jpg<br>
+├─ spk-3.jpg<br>
+├─ ogp.jpg<br>
 └─ favicon.png
 
 ---
